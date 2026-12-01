@@ -74,7 +74,8 @@
   <img src="https://img.shields.io/badge/price-Free-16a34a?style=flat-square" alt="Free" />
   <img src="https://img.shields.io/badge/privacy-local--first-2563eb?style=flat-square" alt="Local-first" />
   <img src="https://img.shields.io/badge/offline-PWA-7c3aed?style=flat-square" alt="Offline PWA" />
-  <img src="https://img.shields.io/badge/license-CC%20BY--NC%204.0-f59e0b?style=flat-square" alt="CC BY-NC 4.0" />
+  <img src="https://img.shields.io/badge/code%20license-AGPL--3.0-f59e0b?style=flat-square" alt="AGPL-3.0 code licence" />
+  <img src="https://img.shields.io/badge/content%20license-CC%20BY--NC%204.0-f59e0b?style=flat-square" alt="CC BY-NC 4.0 content licence" />
 </div>
 
 </div>
@@ -186,6 +187,6 @@ TypeScript · React 19 · Vite · Tailwind CSS · Dexie / IndexedDB · `ts-fsrs`
 
 ## Contributing & licence
 
-LearnDex is built entirely by volunteers. Content is released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) — free for non-commercial use with attribution to LearnDex — while the source code and third-party assets carry their own licences. Native-speaker review is welcome: the starter corpus is generated text, and a careful pass before serious study is recommended.
+LearnDex is built entirely by volunteers. The application source code is licensed under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html), while learning content is [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) — free for non-commercial use with attribution to LearnDex. Third-party assets keep their own licences. Native-speaker review is welcome: the starter corpus is generated text, and a careful pass before serious study is recommended.
 
 > A small tool for careful learners. Free to use, free to share, with no guarantee of fluency and no certificate attached.
