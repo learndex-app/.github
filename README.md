@@ -61,7 +61,7 @@
 <div align="center">
 
 <div class="ld-hero">
-  <img src="https://raw.githubusercontent.com/learndex-app/study/main/public/logo-full-dark.svg" width="360" alt="LearnDex" />
+  <img src="https://raw.githubusercontent.com/learndex-app/.github/main/profile/assets/logo-full-dark.svg" width="360" alt="LearnDex" />
   <p class="ld-tagline">Learn a language one real sentence at a time.</p>
   <p class="ld-sub">Annotated real-life sentences, word-by-word detail, visible grammar and spaced repetition — in a free app that keeps your progress on your device.</p>
   <p>
