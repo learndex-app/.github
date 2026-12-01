@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/learndex-app/.github/main/profile/assets/logo-full-dark.svg" width="420" alt="LearnDex" />
+<img src="https://raw.githubusercontent.com/learndex-app/.github/main/profile/assets/logo-full-dark.svg?v=2" width="420" alt="LearnDex" />
 
 <p align="center"><b>Learn a language one real sentence at a time.</b></p>
 
